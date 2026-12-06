@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Material Launcher — скачать APK</title>
+<style>
+:root{
+  --bg:#f3f6ee; --surface:#ffffff; --ink:#1b2419; --muted:#5a6656;
+  --primary:#2f6b3a; --on-primary:#ffffff; --tonal:#d6ecd2; --line:#d9e1d3;
+  --radius-xl:36px; --radius-m:16px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#10150f; --surface:#192018; --ink:#e4ebdf; --muted:#9aa896; --primary:#8fd29a; --on-primary:#0b2410; --tonal:#243a27; --line:#2c372a;}
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:"Google Sans","Segoe UI",Roboto,system-ui,sans-serif;
+  line-height:1.55; min-height:100vh;
+  display:flex; align-items:center; justify-content:center; padding:24px;
+}
+main{width:100%; max-width:560px}
+.icon{
+  width:96px; height:96px; border-radius:30px; background:var(--primary);
+  display:grid; grid-template-columns:repeat(3,1fr); gap:9px; padding:22px; margin-bottom:28px;
+}
+.icon i{background:var(--on-primary); border-radius:50%; opacity:.95}
+.icon i:nth-child(2n){opacity:.55}
+h1{font-size:clamp(2.2rem,8vw,3.1rem); line-height:1.05; margin:0 0 12px; letter-spacing:-.02em; font-weight:700}
+.lead{font-size:1.1rem; color:var(--muted); margin:0 0 28px}
+.btn{
+  display:inline-flex; align-items:center; gap:12px;
+  background:var(--primary); color:var(--on-primary); text-decoration:none;
+  font-weight:600; font-size:1.1rem; padding:18px 30px; border-radius:var(--radius-xl);
+  transition:transform .15s ease, box-shadow .15s ease;
+}
+.btn:hover{transform:translateY(-2px); box-shadow:0 8px 24px rgba(47,107,58,.3)}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible{outline:3px solid var(--ink); outline-offset:3px}
+.btn svg{width:22px; height:22px; fill:currentColor}
+.meta{display:flex; flex-wrap:wrap; gap:8px; margin:20px 0 36px}
+.chip{background:var(--tonal); color:var(--ink); padding:6px 14px; border-radius:99px; font-size:.9rem}
+.card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-m); padding:22px 24px; margin-bottom:14px}
+.card h2{font-size:1.05rem; margin:0 0 10px}
+.card ol{margin:0; padding-left:1.2em; color:var(--muted)}
+.card li{margin:4px 0}
+.hash{font-family:ui-monospace,Menlo,Consolas,monospace; font-size:.78rem; word-break:break-all; color:var(--muted); margin:0}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <h1>Material Launcher</h1>
+  <p class="lead">Лаунчер для Android в стиле Material. Скачайте APK и установите его на телефон.</p>
+
+  <a class="btn" href="MaterialLauncher.apk" download="MaterialLauncher.apk">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg>
+    Скачать APK
+  </a>
+
+  <div class="meta">
+    <span class="chip">Android</span>
+    <span class="chip">9 МБ</span>
+    <span class="chip">.apk</span>
+  </div>
+
+  <section class="card">
+    <h2>Как установить</h2>
+    <ol>
+      <li>Скачайте файл на телефон.</li>
+      <li>Откройте его из уведомления или из папки «Загрузки».</li>
+      <li>Если система попросит, разрешите установку из этого источника.</li>
+      <li>Нажмите «Установить» и выберите Material Launcher как приложение домашнего экрана.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>Контрольная сумма SHA-256</h2>
+    <p class="hash">7a4d276d73772219cbd2fcc37972369d8acee037efb70b0ad1cdf35388f10fe6</p>
+  </section>
+</main>
+</body>
+</html>
